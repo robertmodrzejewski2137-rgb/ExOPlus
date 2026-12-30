@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"exoplus","version":"1.1.0","name":"Exo Plus","environment":"client",
+ "entrypoints":{"client":["pl.exoplus.ExoPlus"]},
+ "depends":{"minecraft":"1.21.4","fabric-api":"*","exoclient":"3.7.0"}}
